@@ -148,3 +148,5 @@ ArchUnit analiza la estructura del código Java compilado: dependencias, paquete
 ---
 
 Este laboratorio complementa la **[Ruta: de programador a arquitecto](https://github.com/rafareyesarq/ruta-de-programador-a-arquitecto)**.
+
+Publicado bajo licencia [MIT](LICENSE).
